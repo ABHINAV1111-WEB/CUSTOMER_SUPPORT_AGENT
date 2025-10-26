@@ -1,0 +1,48 @@
+# Python virtual environment
+.env/
+venv/
+ENV/
+
+# Python byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# HuggingFace cache and downloaded models
+.cache/
+*.safetensors
+*.bin
+*.model
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local development settings
+*.log
+.DS_Store
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyTorch specific
+*.pt
+*.pth
+
+# Project specific
+model_cache/
